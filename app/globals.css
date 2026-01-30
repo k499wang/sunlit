@@ -1,26 +1,44 @@
 @import "tailwindcss";
 
 :root {
+  /* Sun Life Brand Colors */
+  --sun-blue: #00396c;
+  --sun-blue-hover: #002a50;
+  --sun-yellow: #eaab00;
+  --sun-yellow-hover: #d19900;
+  --sun-teal: #007f7b;
+  --sun-dark-teal: #1a4a4a;
+  --sun-grey-light: #f4f6f8;
+  --sun-grey-text: #333333;
+  --sun-grey-border: #e2e8f0;
+
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: var(--sun-grey-text);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-sun-blue: var(--sun-blue);
+  --color-sun-blue-hover: var(--sun-blue-hover);
+  --color-sun-yellow: var(--sun-yellow);
+  --color-sun-yellow-hover: var(--sun-yellow-hover);
+  --color-sun-teal: var(--sun-teal);
+  --color-sun-dark-teal: var(--sun-dark-teal);
+  --color-sun-grey-light: var(--sun-grey-light);
+  --color-sun-grey-text: var(--sun-grey-text);
+  --color-sun-grey-border: var(--sun-grey-border);
+
+  --font-serif: Georgia, Cambria, "Times New Roman", Times, serif;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+.font-serif {
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
 }
